@@ -180,7 +180,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2019,
-      "citations": 36,
+      "citations": 37,
       "i18n": {
         "ru": {
           "title": "Современное состояние исследований в области синтеза и применения станната цинка",
@@ -693,7 +693,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2017,
-      "citations": 19,
+      "citations": 20,
       "i18n": {
         "ru": {
           "title": "Features of the formation of nanoporous membranes based on alumina from foil and new fields of applications",
@@ -1766,7 +1766,7 @@
       "id": "eiconrusnw-photonic-2016",
       "type": "conference",
       "year": 2016,
-      "citations": 13,
+      "citations": 14,
       "i18n": {
         "ru": {
           "title": "Fabrication of one-dimensional photonic crystals by sol-gel method",
@@ -1804,7 +1804,7 @@
       "id": "jpcs-photonic-predicted-2016",
       "type": "conference",
       "year": 2016,
-      "citations": 23,
+      "citations": 24,
       "i18n": {
         "ru": {
           "title": "Sol-gel fabrication of one-dimensional photonic crystals with predicted transmission spectra",
