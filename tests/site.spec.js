@@ -558,6 +558,35 @@ test.describe('typing trainer', () => {
     await expect(page.locator('.typing-keyboard')).toBeVisible();
   });
 
+  test('a fast, clean letter typed too few times is not ready and says how many it has', async ({ page }) => {
+    // A reader's real state (fr page, target 10 wpm): every letter fast and
+    // without errors, but 3–15 keystrokes of the 20 a ready letter needs. The
+    // tooltip showed only speed and accuracy, so the rule looked broken.
+    await page.addInitScript(() => {
+      const stats = {};
+      const counts = { 'י': 15, 'א': 4, 'ה': 7, 'ו': 5, 'ל': 4, 'ת': 3 };
+      for (const [l, n] of Object.entries(counts)) stats[l] = { ms: Array(n).fill(500), err: Array(n).fill(0) };
+      localStorage.setItem('typing:he', JSON.stringify({ open: 6, target: 10, stats, fresh: null, shown: null }));
+    });
+    await openTrainer(page, '/fr/typing/');
+    await expect(page.locator('.typing-letters li.open')).toHaveCount(6);
+    await expect(page.locator('.typing-letters li.ready')).toHaveCount(0);
+    const titles = await page.locator('.typing-letters li.open').evaluateAll(items => items.map(li => li.title));
+    expect(titles.map(t => t.split(' · ').pop())).toEqual(['15/20', '4/20', '7/20', '5/20', '4/20', '3/20']);
+    expect(titles[0]).toBe('24 mots/min · 100% · 15/20');
+  });
+
+  test('the note on every language names the keystrokes a ready letter needs', async ({ page, request }) => {
+    // The number lives in typing.js; the note must say the same one.
+    const script = await (await request.get('/source/typing.js')).text();
+    const samples = script.match(/var SAMPLES = (\d+);/)[1];
+    const i18n = await i18nOf(request);
+    for (const { code } of i18n.languages) {
+      await page.goto(at(i18n, code, 'typing/'));
+      await expect(page.locator('.typing-note'), code).toContainText(samples);
+    }
+  });
+
   test('the ⓘ folds how it works, the setup page and the word source', async ({ page }) => {
     await openTrainer(page, '/ru/typing/');
     await expect(page.locator('.typing-about summary h1')).toHaveText('Тренажёр слепой печати на иврите ⓘ');

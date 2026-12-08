@@ -27,7 +27,9 @@ words per minute (five keystrokes make a word). The reader may change it.
 _Avoid_: goal, threshold
 
 **Ready letter**:
-An open letter typed at the target speed or faster with at most 5% errors.
+An open letter typed at least 20 times, at the target speed or faster and
+with at most 5% errors. The page names all three conditions: its note and
+each letter's tooltip (speed · accuracy · keystrokes/20).
 When every open letter is ready, the next letter opens.
 _Avoid_: mastered, learned
 

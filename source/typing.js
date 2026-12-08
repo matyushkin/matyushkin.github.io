@@ -71,7 +71,7 @@
     var ready = s.err.length >= SAMPLES && speed >= state.target && err <= ERRORS;
     // How close to ready, 0–1: the slower of speed and accuracy decides.
     var score = Math.min(speed / state.target, err ? ERRORS / err : 1, s.err.length / SAMPLES, 1);
-    return { speed: speed, err: err, ready: ready, score: score };
+    return { speed: speed, err: err, count: s.err.length, ready: ready, score: score };
   }
 
   function open() { return course.letters.slice(0, state.open); }
@@ -199,7 +199,9 @@
         item.style.setProperty('--score', m.score.toFixed(2));
         item.className = 'open' + (m.ready ? ' ready' : '') +
           (l === state.fresh ? ' fresh' : '') + (l === f ? ' focus' : '');
-        item.title = Math.round(m.speed) + ' ' + T.wpm + ' · ' + Math.round((1 - m.err) * 100) + '%';
+        // all three conditions of a ready letter: a reader must see the keystrokes too
+        item.title = Math.round(m.speed) + ' ' + T.wpm + ' · ' + Math.round((1 - m.err) * 100) + '%' +
+          ' · ' + Math.min(m.count, SAMPLES) + '/' + SAMPLES;
       }
       el.letters.appendChild(item);
     });
