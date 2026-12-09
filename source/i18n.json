@@ -317,7 +317,7 @@
           "he": "Тренажёр слепой печати на иврите"
         },
         "description": "Учитесь печатать, не глядя на клавиши, начиная с иврита: настоящие слова, сначала частые буквы, больше практики на буквах с ошибками.",
-        "intro": "Учитесь печатать, не глядя на клавиши. Сначала открыты шесть самых частых букв. Новая буква открывается, когда вы набрали каждую открытую букву не меньше 20 раз, с целевой скоростью и не больше чем с 5% ошибок. Буквы, на которых вы ошибаетесь, попадаются чаще. Прогресс хранится в этом браузере.",
+        "intro": "Учитесь печатать, не глядя на клавиши. Сначала открыты шесть самых частых букв. Новая буква открывается при двух условиях. Каждая открытая буква взяла свою планку: не меньше 20 нажатий, с целевой скоростью и не больше чем с 10% ошибок; взятая планка остаётся за буквой. И по всем открытым буквам вместе ошибок не больше 10%. Буквы, на которых вы ошибаетесь, попадаются чаще. Прогресс хранится в этом браузере.",
         "phone": "Для тренажёра нужна настоящая клавиатура.",
         "noscript": "Для тренажёра нужен JavaScript.",
         "letters": "Буквы",
@@ -482,7 +482,7 @@
           "he": "Hebrew touch typing trainer"
         },
         "description": "Learn to type without looking at the keys, starting with Hebrew: real words, the frequent letters first, more practice for the letters you miss.",
-        "intro": "Learn to type without looking at the keys. You start with the six most frequent letters. A new letter opens when you have typed every open letter at least 20 times, at the target speed and with at most 5% errors. The letters you miss come up more often. Your progress stays in this browser.",
+        "intro": "Learn to type without looking at the keys. You start with the six most frequent letters. A new letter opens when two conditions hold. Each open letter has reached its mark: at least 20 keystrokes, at the target speed and with at most 10% errors; a letter that reached its mark keeps it. And your errors over all open letters together are at most 10%. The letters you miss come up more often. Your progress stays in this browser.",
         "phone": "The trainer needs a physical keyboard.",
         "noscript": "The trainer needs JavaScript.",
         "letters": "Letters",
@@ -651,7 +651,7 @@
           "he": "מאמן הקלדה עיוורת בעברית"
         },
         "description": "ללמוד להקליד בלי להסתכל על המקלדת, החל מעברית: מילים אמיתיות, קודם האותיות הנפוצות, יותר תרגול לאותיות שבהן טועים.",
-        "intro": "ללמוד להקליד בלי להסתכל על המקשים. מתחילים עם שש האותיות הנפוצות ביותר. אות חדשה נפתחת כשכל אות פתוחה הוקלדה 20 פעמים לפחות, במהירות היעד ועם 5% שגיאות לכל היותר. אותיות שבהן טועים מופיעות לעיתים קרובות יותר. ההתקדמות נשמרת בדפדפן הזה.",
+        "intro": "ללמוד להקליד בלי להסתכל על המקשים. מתחילים עם שש האותיות הנפוצות ביותר. אות חדשה נפתחת בשני תנאים. כל אות פתוחה הגיעה לרף שלה: 20 הקשות לפחות, במהירות היעד ועם 10% שגיאות לכל היותר; אות שהגיעה לרף שומרת עליו. ובכל האותיות הפתוחות יחד יש 10% שגיאות לכל היותר. אותיות שבהן טועים מופיעות לעיתים קרובות יותר. ההתקדמות נשמרת בדפדפן הזה.",
         "phone": "המאמן דורש מקלדת פיזית.",
         "noscript": "המאמן דורש JavaScript.",
         "letters": "אותיות",
@@ -820,7 +820,7 @@
           "he": "Entraîneur de dactylographie en hébreu"
         },
         "description": "Apprendre à taper sans regarder les touches, en commençant par l’hébreu : de vrais mots, les lettres fréquentes d’abord, plus d’exercice pour les lettres où l’on se trompe.",
-        "intro": "Apprenez à taper sans regarder les touches. Au début, les six lettres les plus fréquentes sont ouvertes. Une nouvelle lettre s’ouvre quand vous avez tapé chaque lettre ouverte au moins 20 fois, à la vitesse cible et avec au plus 5 % d’erreurs. Les lettres où vous vous trompez reviennent plus souvent. Votre progression reste dans ce navigateur.",
+        "intro": "Apprenez à taper sans regarder les touches. Au début, les six lettres les plus fréquentes sont ouvertes. Une nouvelle lettre s’ouvre à deux conditions. Chaque lettre ouverte a atteint son seuil : au moins 20 frappes, à la vitesse cible et avec au plus 10 % d’erreurs ; une lettre qui l’a atteint le garde. Et vos erreurs sur l’ensemble des lettres ouvertes ne dépassent pas 10 %. Les lettres où vous vous trompez reviennent plus souvent. Votre progression reste dans ce navigateur.",
         "phone": "L’entraîneur demande un vrai clavier.",
         "noscript": "L’entraîneur demande JavaScript.",
         "letters": "Lettres",
@@ -990,7 +990,7 @@
           "he": "希伯来语盲打练习"
         },
         "description": "学习不看键盘打字，先从希伯来语开始：真实的单词，先练常用字母，打错的字母多练。",
-        "intro": "学习不看键盘打字。一开始只开放六个最常用的字母。当每个已开放的字母都已打过至少 20 次，且以目标速度打出、错误不超过 5% 时，就会开放一个新字母。打错的字母会出现得更频繁。进度保存在此浏览器中。",
+        "intro": "学习不看键盘打字。一开始只开放六个最常用的字母。开放新字母需要满足两个条件。每个已开放的字母都已达标：至少打过 20 次，以目标速度打出，错误不超过 10%；字母一旦达标，就一直算达标。并且所有已开放字母合计的错误不超过 10%。打错的字母会出现得更频繁。进度保存在此浏览器中。",
         "phone": "此练习需要实体键盘。",
         "noscript": "此练习需要 JavaScript。",
         "letters": "字母",
@@ -1160,7 +1160,7 @@
           "he": "ヘブライ語タッチタイピング練習"
         },
         "description": "キーを見ずに打つ練習。まずはヘブライ語から：実際の単語、よく使う文字から順に、間違えた文字を多めに練習します。",
-        "intro": "キーを見ずに打つ練習です。最初はもっともよく使う6文字から始めます。開いている文字をそれぞれ20回以上打ち、目標速度で、誤りを5%以下で打てるようになると、新しい文字が開きます。間違えた文字はより多く出てきます。進み具合はこのブラウザーに保存されます。",
+        "intro": "キーを見ずに打つ練習です。最初はもっともよく使う6文字から始めます。新しい文字が開く条件は二つです。開いている文字がそれぞれ基準に達していること（20回以上打ち、目標速度で、誤りが10%以下）。一度基準に達した文字は、そのまま達成済みとして扱われます。そして、開いている文字全体での誤りが10%以下であること。間違えた文字はより多く出てきます。進み具合はこのブラウザーに保存されます。",
         "phone": "この練習には物理キーボードが必要です。",
         "noscript": "この練習には JavaScript が必要です。",
         "letters": "文字",
@@ -1330,7 +1330,7 @@
           "he": "Entrenador de mecanografía en hebreo"
         },
         "description": "Aprende a escribir sin mirar las teclas, empezando por el hebreo: palabras reales, primero las letras frecuentes, más práctica para las letras en que te equivocas.",
-        "intro": "Aprende a escribir sin mirar las teclas. Al principio están abiertas las seis letras más frecuentes. Una letra nueva se abre cuando has escrito cada letra abierta al menos 20 veces, a la velocidad objetivo y con un 5 % de errores como máximo. Las letras en que te equivocas salen más a menudo. Tu progreso se queda en este navegador.",
+        "intro": "Aprende a escribir sin mirar las teclas. Al principio están abiertas las seis letras más frecuentes. Una letra nueva se abre con dos condiciones. Cada letra abierta ha alcanzado su marca: al menos 20 pulsaciones, a la velocidad objetivo y con un 10 % de errores como máximo; la letra que la alcanza la conserva. Y tus errores en el conjunto de las letras abiertas no pasan del 10 %. Las letras en que te equivocas salen más a menudo. Tu progreso se queda en este navegador.",
         "phone": "El entrenador necesita un teclado físico.",
         "noscript": "El entrenador necesita JavaScript.",
         "letters": "Letras",
@@ -1500,7 +1500,7 @@
           "he": "Treinador de digitação em hebraico"
         },
         "description": "Aprenda a digitar sem olhar para as teclas, começando pelo hebraico: palavras reais, primeiro as letras frequentes, mais prática para as letras em que você erra.",
-        "intro": "Aprenda a digitar sem olhar para as teclas. No começo, as seis letras mais frequentes estão abertas. Uma letra nova se abre quando você digitou cada letra aberta pelo menos 20 vezes, na velocidade-alvo e com no máximo 5% de erros. As letras em que você erra aparecem mais vezes. Seu progresso fica neste navegador.",
+        "intro": "Aprenda a digitar sem olhar para as teclas. No começo, as seis letras mais frequentes estão abertas. Uma letra nova se abre com duas condições. Cada letra aberta atingiu sua marca: pelo menos 20 toques, na velocidade-alvo e com no máximo 10% de erros; a letra que a atinge a mantém. E seus erros no conjunto das letras abertas não passam de 10%. As letras em que você erra aparecem mais vezes. Seu progresso fica neste navegador.",
         "phone": "O treinador precisa de um teclado físico.",
         "noscript": "O treinador precisa de JavaScript.",
         "letters": "Letras",
@@ -1670,7 +1670,7 @@
           "he": "Hebräisch-Tipptrainer"
         },
         "description": "Tippen lernen, ohne auf die Tasten zu schauen, zuerst auf Hebräisch: echte Wörter, die häufigen Buchstaben zuerst, mehr Übung für die Buchstaben mit Fehlern.",
-        "intro": "Lernen Sie, ohne Blick auf die Tasten zu tippen. Am Anfang sind die sechs häufigsten Buchstaben offen. Ein neuer Buchstabe öffnet sich, wenn Sie jeden offenen Buchstaben mindestens 20-mal getippt haben, im Zieltempo und mit höchstens 5 % Fehlern. Buchstaben mit Fehlern kommen öfter vor. Ihr Fortschritt bleibt in diesem Browser.",
+        "intro": "Lernen Sie, ohne Blick auf die Tasten zu tippen. Am Anfang sind die sechs häufigsten Buchstaben offen. Ein neuer Buchstabe öffnet sich unter zwei Bedingungen. Jeder offene Buchstabe hat seine Marke erreicht: mindestens 20 Anschläge, im Zieltempo und mit höchstens 10 % Fehlern; eine erreichte Marke bleibt dem Buchstaben erhalten. Und über alle offenen Buchstaben zusammen machen Sie höchstens 10 % Fehler. Buchstaben mit Fehlern kommen öfter vor. Ihr Fortschritt bleibt in diesem Browser.",
         "phone": "Der Trainer braucht eine echte Tastatur.",
         "noscript": "Der Trainer braucht JavaScript.",
         "letters": "Buchstaben",
@@ -1840,7 +1840,7 @@
           "he": "히브리어 타자 연습기"
         },
         "description": "자판을 보지 않고 치는 법을 히브리어부터 배웁니다: 실제 단어, 자주 쓰는 글자부터, 틀리는 글자는 더 많이 연습합니다.",
-        "intro": "자판을 보지 않고 치는 법을 배웁니다. 처음에는 가장 자주 쓰는 여섯 글자가 열려 있습니다. 열린 글자를 각각 20번 이상, 목표 속도로, 오류 5% 이하로 치면 새 글자가 열립니다. 틀리는 글자는 더 자주 나옵니다. 진행 상황은 이 브라우저에 남습니다.",
+        "intro": "자판을 보지 않고 치는 법을 배웁니다. 처음에는 가장 자주 쓰는 여섯 글자가 열려 있습니다. 새 글자는 두 가지 조건이 맞으면 열립니다. 열린 글자가 각각 기준에 도달해야 합니다. 기준은 20번 이상, 목표 속도로, 오류 10% 이하입니다. 한 번 기준에 도달한 글자는 계속 도달한 것으로 봅니다. 그리고 열린 글자 전체의 오류가 10% 이하여야 합니다. 틀리는 글자는 더 자주 나옵니다. 진행 상황은 이 브라우저에 남습니다.",
         "phone": "이 연습기에는 실제 키보드가 필요합니다.",
         "noscript": "이 연습기에는 JavaScript가 필요합니다.",
         "letters": "글자",
@@ -2010,7 +2010,7 @@
           "he": "مدرّب الكتابة باللمس بالعبرية"
         },
         "description": "تعلّم الكتابة دون النظر إلى المفاتيح، بدءًا بالعبرية: كلمات حقيقية، والحروف الشائعة أولًا، وتمرين أكثر على الحروف التي تخطئ فيها.",
-        "intro": "تعلّم الكتابة دون النظر إلى المفاتيح. تبدأ بستة حروف هي الأكثر شيوعًا. يُفتح حرف جديد عندما تكون قد كتبت كل حرف مفتوح 20 مرة على الأقل، بالسرعة المستهدفة وبأخطاء لا تزيد على 5%. الحروف التي تخطئ فيها تظهر أكثر. يبقى تقدّمك في هذا المتصفح.",
+        "intro": "تعلّم الكتابة دون النظر إلى المفاتيح. تبدأ بستة حروف هي الأكثر شيوعًا. يُفتح حرف جديد بشرطين. أن يكون كل حرف مفتوح قد بلغ حدّه: 20 ضغطة على الأقل، بالسرعة المستهدفة وبأخطاء لا تزيد على 10%؛ والحرف الذي بلغ حدّه يحتفظ به. وألّا تزيد أخطاؤك في الحروف المفتوحة مجتمعةً على 10%. الحروف التي تخطئ فيها تظهر أكثر. يبقى تقدّمك في هذا المتصفح.",
         "phone": "يحتاج المدرّب إلى لوحة مفاتيح حقيقية.",
         "noscript": "يحتاج المدرّب إلى JavaScript.",
         "letters": "الحروف",
@@ -2180,7 +2180,7 @@
           "he": "Allenatore di dattilografia in ebraico"
         },
         "description": "Imparare a scrivere senza guardare i tasti, a partire dall’ebraico: parole vere, prima le lettere frequenti, più esercizio per le lettere sbagliate.",
-        "intro": "Impara a scrivere senza guardare i tasti. All’inizio sono aperte le sei lettere più frequenti. Una nuova lettera si apre quando hai scritto ogni lettera aperta almeno 20 volte, alla velocità obiettivo e con al massimo il 5% di errori. Le lettere che sbagli tornano più spesso. I tuoi progressi restano in questo browser.",
+        "intro": "Impara a scrivere senza guardare i tasti. All’inizio sono aperte le sei lettere più frequenti. Una nuova lettera si apre a due condizioni. Ogni lettera aperta ha raggiunto il suo traguardo: almeno 20 battute, alla velocità obiettivo e con al massimo il 10% di errori; una lettera che lo ha raggiunto lo conserva. E gli errori sull’insieme delle lettere aperte non superano il 10%. Le lettere che sbagli tornano più spesso. I tuoi progressi restano in questo browser.",
         "phone": "L’allenatore richiede una tastiera fisica.",
         "noscript": "L’allenatore richiede JavaScript.",
         "letters": "Lettere",
@@ -2352,7 +2352,7 @@
           "he": "Εκπαιδευτής τυφλού συστήματος στα εβραϊκά"
         },
         "description": "Μάθετε να πληκτρολογείτε χωρίς να κοιτάτε τα πλήκτρα, ξεκινώντας από τα εβραϊκά: πραγματικές λέξεις, πρώτα τα συχνά γράμματα, περισσότερη εξάσκηση στα γράμματα με λάθη.",
-        "intro": "Μάθετε να πληκτρολογείτε χωρίς να κοιτάτε τα πλήκτρα. Στην αρχή είναι ανοιχτά τα έξι συχνότερα γράμματα. Ένα νέο γράμμα ανοίγει όταν έχετε πληκτρολογήσει κάθε ανοιχτό γράμμα τουλάχιστον 20 φορές, με την ταχύτητα-στόχο και με έως 5% λάθη. Τα γράμματα στα οποία κάνετε λάθη εμφανίζονται πιο συχνά. Η πρόοδός σας μένει σε αυτόν τον περιηγητή.",
+        "intro": "Μάθετε να πληκτρολογείτε χωρίς να κοιτάτε τα πλήκτρα. Στην αρχή είναι ανοιχτά τα έξι συχνότερα γράμματα. Ένα νέο γράμμα ανοίγει με δύο προϋποθέσεις. Κάθε ανοιχτό γράμμα έχει πιάσει το όριό του: τουλάχιστον 20 πληκτρολογήσεις, με την ταχύτητα-στόχο και με έως 10% λάθη· ένα γράμμα που το έπιασε το κρατά. Και τα λάθη σας σε όλα τα ανοιχτά γράμματα μαζί δεν ξεπερνούν το 10%. Τα γράμματα στα οποία κάνετε λάθη εμφανίζονται πιο συχνά. Η πρόοδός σας μένει σε αυτόν τον περιηγητή.",
         "phone": "Ο εκπαιδευτής χρειάζεται φυσικό πληκτρολόγιο.",
         "noscript": "Ο εκπαιδευτής χρειάζεται JavaScript.",
         "letters": "Γράμματα",
@@ -2524,7 +2524,7 @@
           "he": "Եբրայերենով կույր տպագրության մարզիչ"
         },
         "description": "Սովորեք տպել՝ առանց ստեղներին նայելու, սկսած եբրայերենից․ իրական բառեր, սկզբում հաճախակի տառերը, ավելի շատ վարժություն սխալվող տառերի համար։",
-        "intro": "Սովորեք տպել՝ առանց ստեղներին նայելու։ Սկզբում բաց են վեց ամենահաճախակի տառերը։ Նոր տառը բացվում է, երբ յուրաքանչյուր բաց տառ տպել եք առնվազն 20 անգամ՝ նպատակային արագությամբ և առավելագույնը 5% սխալով։ Այն տառերը, որոնցում սխալվում եք, ավելի հաճախ են հանդիպում։ Ձեր առաջընթացը մնում է այս դիտարկիչում։",
+        "intro": "Սովորեք տպել՝ առանց ստեղներին նայելու։ Սկզբում բաց են վեց ամենահաճախակի տառերը։ Նոր տառը բացվում է երկու պայմանով։ Յուրաքանչյուր բաց տառ հասել է իր շեմին՝ առնվազն 20 սեղմում, նպատակային արագությամբ և առավելագույնը 10% սխալով. շեմին հասած տառը պահպանում է այն։ Եվ բոլոր բաց տառերում միասին սխալները 10%-ից շատ չեն։ Այն տառերը, որոնցում սխալվում եք, ավելի հաճախ են հանդիպում։ Ձեր առաջընթացը մնում է այս դիտարկիչում։",
         "phone": "Մարզիչի համար անհրաժեշտ է իրական ստեղնաշար։",
         "noscript": "Մարզիչի համար անհրաժեշտ է JavaScript։",
         "letters": "Տառեր",
@@ -2696,7 +2696,7 @@
           "he": "ბრმა ბეჭდვის ტრენაჟორი ებრაულად"
         },
         "description": "ისწავლეთ ბეჭდვა კლავიშებზე დაუხედავად, ებრაულით დაწყებული: ნამდვილი სიტყვები, ჯერ ხშირი ასოები, მეტი ვარჯიში იმ ასოებზე, რომლებშიც ცდებით.",
-        "intro": "ისწავლეთ ბეჭდვა კლავიშებზე დაუხედავად. დასაწყისში ღიაა ექვსი ყველაზე ხშირი ასო. ახალი ასო იხსნება, როცა ყოველი ღია ასო დაბეჭდილი გაქვთ სულ მცირე 20-ჯერ, მიზნობრივი სიჩქარით და არაუმეტეს 5% შეცდომით. ასოები, რომლებშიც ცდებით, უფრო ხშირად გხვდებათ. თქვენი პროგრესი ამ ბრაუზერში რჩება.",
+        "intro": "ისწავლეთ ბეჭდვა კლავიშებზე დაუხედავად. დასაწყისში ღიაა ექვსი ყველაზე ხშირი ასო. ახალი ასო იხსნება ორი პირობით. ყოველმა ღია ასომ მიაღწია თავის ზღვარს: სულ მცირე 20 დაჭერა, მიზნობრივი სიჩქარით და არაუმეტეს 10% შეცდომით; ასო, რომელმაც ზღვარს მიაღწია, მას ინარჩუნებს. და ყველა ღია ასოზე ერთად შეცდომები 10%-ს არ აღემატება. ასოები, რომლებშიც ცდებით, უფრო ხშირად გხვდებათ. თქვენი პროგრესი ამ ბრაუზერში რჩება.",
         "phone": "ტრენაჟორს ნამდვილი კლავიატურა სჭირდება.",
         "noscript": "ტრენაჟორს JavaScript სჭირდება.",
         "letters": "ასოები",
