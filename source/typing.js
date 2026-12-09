@@ -2,7 +2,8 @@
 // with its words in the page language (build_site.py, life repo); this script
 // loads a course (typing/<code>.json), writes lines of real words made of the
 // open letters, measures every letter and opens the next one when every open
-// letter is ready. Progress stays in this browser only.
+// letter has reached its mark (been ready once) and the errors over all open
+// letters are few. Progress stays in this browser only.
 (function () {
   'use strict';
 
@@ -11,7 +12,7 @@
   var T = JSON.parse(document.getElementById('typing-words').textContent);
 
   var START = 6;          // letters open at the start of a course
-  var ERRORS = 0.05;      // at most this share of errors for a ready letter
+  var ERRORS = 0.10;      // at most this share of errors: a ready letter, all open letters together
   var SAMPLES = 20;       // keystrokes a letter needs before it can be ready
   var KEEP = 30;          // keystrokes remembered per letter
   var AWAY = 3000;        // ms: a longer pause is time away, not typing
@@ -57,6 +58,12 @@
     if (!s || !s.stats) s = { open: START, target: 35, stats: {}, fresh: null };
     if (!s.time) s.time = { day: '', today: 0, total: 0 };
     course.letters.forEach(function (l) { if (!s.stats[l]) s.stats[l] = { ms: [], err: [] }; });
+    // Progress saved before marks existed: a letter opened only after every
+    // letter before it was ready, so all but the newest have their mark.
+    if (!s.marked) {
+      s.marked = {};
+      if (s.open > START) course.letters.slice(0, s.open - 1).forEach(function (l) { s.marked[l] = true; });
+    }
     return s;
   }
 
@@ -85,16 +92,33 @@
     return worst;
   }
 
-  // The letter the next line leans on: the new letter until it is ready,
+  // The letter the next line leans on: the new letter until it has its mark,
   // otherwise the weakest one.
   function focus() {
-    if (state.fresh && !measure(state.fresh).ready) return state.fresh;
+    if (state.fresh && !state.marked[state.fresh]) return state.fresh;
     return weakest();
   }
 
+  // The share of errors over the remembered keystrokes of all open letters.
+  function errors() {
+    var wrong = 0, all = 0;
+    open().forEach(function (l) {
+      var e = state.stats[l].err;
+      all += e.length;
+      wrong += e.filter(Boolean).length;
+    });
+    return all ? wrong / all : 0;
+  }
+
+  // A letter that is ready takes its mark and keeps it: a later slip on an
+  // old letter makes it weak again (more practice), but never locks the next.
+  // Asking every open letter to be ready at one moment grew harder with each
+  // letter: twenty-odd small samples seldom all pass at once.
   function advance() {
+    open().forEach(function (l) { if (measure(l).ready) state.marked[l] = true; });
     if (state.open >= course.letters.length) return;
-    if (!open().every(function (l) { return measure(l).ready; })) return;
+    if (!open().every(function (l) { return state.marked[l]; })) return;
+    if (errors() > ERRORS) return;
     state.open += 1;
     state.fresh = course.letters[state.open - 1];
   }
@@ -206,7 +230,7 @@
       el.letters.appendChild(item);
     });
     var parts = [];
-    if (state.fresh && !measure(state.fresh).ready) parts.push(T.fresh + T.colon + ' ' + state.fresh);
+    if (state.fresh && !state.marked[state.fresh]) parts.push(T.fresh + T.colon + ' ' + state.fresh);
     var w = weakest();
     if (w && w !== state.fresh) parts.push(T.weakest + T.colon + ' ' + w);
     el.status.textContent = parts.join(' · ');

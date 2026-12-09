@@ -22,19 +22,27 @@ frequent letters open.
 _Avoid_: unlocked, active, learned
 
 **Target speed**:
-The speed every open letter must reach before the next letter opens, in
+The speed every open letter must reach for its mark, in
 words per minute (five keystrokes make a word). The reader may change it.
 _Avoid_: goal, threshold
 
 **Ready letter**:
 An open letter typed at least 20 times, at the target speed or faster and
-with at most 5% errors. The page names all three conditions: its note and
-each letter's tooltip (speed · accuracy · keystrokes/20).
-When every open letter is ready, the next letter opens.
+with at most 10% errors, over its last 30 keystrokes. The page names all
+three conditions: its note and each letter's tooltip (speed · accuracy ·
+keystrokes/20). A letter may stop being ready.
 _Avoid_: mastered, learned
 
+**Mark**:
+What an open letter takes the first time it is ready, and keeps. The next
+letter opens when every open letter has its mark and the errors over all open
+letters together are at most 10%. A letter that slips after its mark is weak
+again but locks nothing: asking all open letters to be ready at one moment
+grew harder with every letter.
+_Avoid_: passed, mastered
+
 **New letter**:
-The letter that opened most recently, until it is ready.
+The letter that opened most recently, until it has its mark.
 
 **Weak letter**:
 An open letter that is not ready. The weakest one comes up most often in the

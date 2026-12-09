@@ -576,15 +576,48 @@ test.describe('typing trainer', () => {
     expect(titles[0]).toBe('24 mots/min · 100% · 15/20');
   });
 
-  test('the note on every language names the keystrokes a ready letter needs', async ({ page, request }) => {
-    // The number lives in typing.js; the note must say the same one.
+  test('the note on every language names the keystrokes and the errors a ready letter may have', async ({ page, request }) => {
+    // The numbers live in typing.js; the note must say the same ones.
     const script = await (await request.get('/source/typing.js')).text();
     const samples = script.match(/var SAMPLES = (\d+);/)[1];
+    const errors = String(Math.round(100 * Number(script.match(/var ERRORS = ([\d.]+);/)[1])));
     const i18n = await i18nOf(request);
     for (const { code } of i18n.languages) {
       await page.goto(at(i18n, code, 'typing/'));
       await expect(page.locator('.typing-note'), code).toContainText(samples);
+      await expect(page.locator('.typing-note'), code).toContainText(new RegExp(errors + '\\s?%'));
     }
+  });
+
+  test('an old letter that slips after its mark does not lock the next letter', async ({ page }) => {
+    // A reader's report: with every open letter asked to be ready at one
+    // moment, two slips in an old letter's 30 keystrokes locked the course.
+    // Progress saved before marks existed: seven letters open, the seventh new.
+    await page.addInitScript(() => {
+      const stats = {};
+      for (const l of ['י', 'א', 'ה', 'ו', 'ל', 'ת', 'ש']) stats[l] = { ms: Array(30).fill(100), err: Array(30).fill(0) };
+      stats['א'].err = Array(30).fill(0).fill(1, 20);  // ten fresh slips: far from ready
+      localStorage.setItem('typing:he', JSON.stringify({ open: 7, target: 10, stats, fresh: 'ש', shown: 'ש' }));
+    });
+    await openTrainer(page);
+    await expect(page.locator('.typing-letters li.open')).toHaveCount(7);
+    await typeLine(page, await page.locator('.typing-line').textContent());
+    await expect(page.locator('.typing-letters li.open')).toHaveCount(8);
+  });
+
+  test('many errors over all open letters keep the next letter locked', async ({ page }) => {
+    await page.addInitScript(() => {
+      const stats = {}, marked = {};
+      for (const l of ['י', 'א', 'ה', 'ו', 'ל', 'ת']) {
+        stats[l] = { ms: Array(30).fill(100), err: Array(30).fill(1) };
+        marked[l] = true;
+      }
+      localStorage.setItem('typing:he', JSON.stringify({ open: 6, target: 10, stats, fresh: null, shown: null, marked }));
+    });
+    await openTrainer(page);
+    await typeLine(page, await page.locator('.typing-line').textContent());
+    await expect(page.locator('.typing-accuracy')).toHaveText('100%');
+    await expect(page.locator('.typing-letters li.open')).toHaveCount(6);
   });
 
   test('the ⓘ folds how it works, the setup page and the word source', async ({ page }) => {
