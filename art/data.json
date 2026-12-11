@@ -382,7 +382,10 @@
           "youtube": "QA9sg-Tgs8c",
           "vertical": true
         }
-      ]
+      ],
+      "clips": {
+        "tiktok": "https://www.tiktok.com/@leo_matyushkin/video/7690130721876364565"
+      }
     },
     {
       "id": "beneath-the-light",
@@ -404,7 +407,10 @@
         {
           "youtube": "_zGUEe13TPw"
         }
-      ]
+      ],
+      "clips": {
+        "tiktok": "https://www.tiktok.com/@leo_matyushkin/video/7655201795865578753"
+      }
     },
     {
       "id": "dead-man-in-the-bookshop",
@@ -427,7 +433,10 @@
           "youtube": "eOXW1aLJcAc",
           "vertical": true
         }
-      ]
+      ],
+      "clips": {
+        "instagram": "https://www.instagram.com/reel/DdyLQPoMcam/"
+      }
     },
     {
       "id": "leaving-sideways-quietly",
@@ -450,7 +459,11 @@
           "youtube": "3SYWdBOeiY8",
           "vertical": true
         }
-      ]
+      ],
+      "clips": {
+        "instagram": "https://www.instagram.com/reel/DfIK04Zh-JC/",
+        "tiktok": "https://www.tiktok.com/@leo_matyushkin/video/7702525457584901394"
+      }
     },
     {
       "id": "small-collisions",
@@ -470,7 +483,11 @@
           "youtube": "HTOzq0fDCPw",
           "vertical": true
         }
-      ]
+      ],
+      "clips": {
+        "instagram": "https://www.instagram.com/reel/DgyPE0TNY1n/",
+        "tiktok": "https://www.tiktok.com/@leo_matyushkin/video/7717806784576113941"
+      }
     }
   ],
   "books": [

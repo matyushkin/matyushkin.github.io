@@ -198,7 +198,8 @@
         "release": {
           "clip": "Клип",
           "listen": "Слушать",
-          "post": "Публикация"
+          "post": "Публикация",
+          "more": "Ещё"
         },
         "types": {
           "book": "книга",
@@ -398,7 +399,8 @@
         "release": {
           "clip": "Video",
           "listen": "Listen",
-          "post": "Post by"
+          "post": "Post by",
+          "more": "More"
         },
         "types": {
           "book": "book",
@@ -562,7 +564,8 @@
         "release": {
           "clip": "קליפ",
           "listen": "האזנה",
-          "post": "פוסט של"
+          "post": "פוסט של",
+          "more": "עוד"
         },
         "types": {
           "book": "ספר",
@@ -731,7 +734,8 @@
         "release": {
           "clip": "Clip",
           "listen": "Écouter",
-          "post": "Publication de"
+          "post": "Publication de",
+          "more": "Plus"
         },
         "types": {
           "book": "livre",
@@ -900,7 +904,8 @@
         "release": {
           "clip": "MV",
           "listen": "收听",
-          "post": "帖子"
+          "post": "帖子",
+          "more": "更多"
         },
         "types": {
           "book": "书籍",
@@ -1070,7 +1075,8 @@
         "release": {
           "clip": "MV",
           "listen": "聴く",
-          "post": "投稿"
+          "post": "投稿",
+          "more": "その他"
         },
         "types": {
           "book": "書籍",
@@ -1240,7 +1246,8 @@
         "release": {
           "clip": "Videoclip",
           "listen": "Escuchar",
-          "post": "Publicación de"
+          "post": "Publicación de",
+          "more": "Más"
         },
         "types": {
           "book": "libro",
@@ -1410,7 +1417,8 @@
         "release": {
           "clip": "Clipe",
           "listen": "Ouvir",
-          "post": "Publicação de"
+          "post": "Publicação de",
+          "more": "Mais"
         },
         "types": {
           "book": "livro",
@@ -1580,7 +1588,8 @@
         "release": {
           "clip": "Musikvideo",
           "listen": "Anhören",
-          "post": "Beitrag von"
+          "post": "Beitrag von",
+          "more": "Mehr"
         },
         "types": {
           "book": "Buch",
@@ -1750,7 +1759,8 @@
         "release": {
           "clip": "뮤직비디오",
           "listen": "듣기",
-          "post": "게시물"
+          "post": "게시물",
+          "more": "더보기"
         },
         "types": {
           "book": "책",
@@ -1920,7 +1930,8 @@
         "release": {
           "clip": "فيديو كليب",
           "listen": "استمع",
-          "post": "منشور من"
+          "post": "منشور من",
+          "more": "المزيد"
         },
         "types": {
           "book": "كتاب",
@@ -2090,7 +2101,8 @@
         "release": {
           "clip": "Videoclip",
           "listen": "Ascolta",
-          "post": "Post di"
+          "post": "Post di",
+          "more": "Altro"
         },
         "types": {
           "book": "libro",
@@ -2261,7 +2273,8 @@
         "release": {
           "clip": "Βίντεο κλιπ",
           "listen": "Ακρόαση",
-          "post": "Ανάρτηση από"
+          "post": "Ανάρτηση από",
+          "more": "Περισσότερα"
         },
         "types": {
           "book": "βιβλίο",
@@ -2433,7 +2446,8 @@
         "release": {
           "clip": "Տեսահոլովակ",
           "listen": "Լսել",
-          "post": "Գրառում՝"
+          "post": "Գրառում՝",
+          "more": "Ավելին"
         },
         "types": {
           "book": "գիրք",
@@ -2605,7 +2619,8 @@
         "release": {
           "clip": "ვიდეოკლიპი",
           "listen": "მოსმენა",
-          "post": "პოსტი:"
+          "post": "პოსტი:",
+          "more": "მეტი"
         },
         "types": {
           "book": "წიგნი",
