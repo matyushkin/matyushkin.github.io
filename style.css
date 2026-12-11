@@ -373,6 +373,9 @@ article li { margin-bottom: 0.25em; font-size: 0.95em; }
     text-shadow: 0 0 4px #000;
 }
 .release-clip:hover img { opacity: 1; }
+/* A vertical clip's cover carries its title at the bottom: the square tile
+   shows the part above it, where the cover's hero is. */
+.release-clip-vertical img { object-position: 50% 30%; }
 
 main h3 {
     font-family: 'Computer Modern Sans', 'Heebo Hebrew', 'Noto Sans Armenian', 'Noto Sans Georgian', sans-serif;
@@ -396,8 +399,6 @@ main h3 {
 .tile {
     position: relative;
     display: block;
-    text-decoration: none;
-    color: inherit;
     line-height: 1.3;
 }
 
@@ -409,7 +410,7 @@ main h3 {
     display: block;
 }
 
-.tile-caption { display: block; font-size: 0.8em; margin-top: 0.3em; overflow-wrap: anywhere; }
+.tile-caption { display: block; font-size: 0.8em; margin-top: 0.3em; overflow-wrap: anywhere; hyphens: auto; }
 .tile-badge {
     position: absolute;
     top: 0.4em;
