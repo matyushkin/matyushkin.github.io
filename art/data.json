@@ -428,6 +428,49 @@
           "vertical": true
         }
       ]
+    },
+    {
+      "id": "leaving-sideways-quietly",
+      "title": "Leaving Sideways Quietly",
+      "date": "2026-10-30",
+      "duration": "1:14",
+      "cover": "covers/leaving-sideways-quietly.jpg",
+      "links": {
+        "spotify": "https://open.spotify.com/album/51LgKBCvcDHNP6uRiyjeA7",
+        "apple": "https://music.apple.com/album/6827325422",
+        "youtubeMusic": "https://music.youtube.com/watch?v=UQZj0AwUPfI",
+        "yandexMusic": "https://music.yandex.ru/album/44663511",
+        "vkMusic": "https://music.vk.com/link/3IRVS",
+        "deezer": "https://www.deezer.com/album/1130932781",
+        "kionMusic": "https://music.mts.ru/album/44663511",
+        "bandlink": "https://band.link/NamC5"
+      },
+      "videos": [
+        {
+          "youtube": "3SYWdBOeiY8",
+          "vertical": true
+        }
+      ]
+    },
+    {
+      "id": "small-collisions",
+      "title": "Small Collisions",
+      "date": "2026-12-11",
+      "duration": "1:25",
+      "cover": "covers/small-collisions.jpg",
+      "links": {
+        "spotify": "https://open.spotify.com/album/5sPy39cinR08PfhIc9EeeR",
+        "apple": "https://music.apple.com/album/6843280361",
+        "yandexMusic": "https://music.yandex.ru/album/45351298",
+        "vkMusic": "https://music.vk.com/link/4KJsC",
+        "bandlink": "https://band.link/GS3en"
+      },
+      "videos": [
+        {
+          "youtube": "HTOzq0fDCPw",
+          "vertical": true
+        }
+      ]
     }
   ],
   "books": [
