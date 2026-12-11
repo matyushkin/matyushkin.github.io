@@ -985,7 +985,8 @@
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x0O884MAAAAJ&citation_for_view=x0O884MAAAAJ:qxL8FJ1GzNcC",
         "researchgate": "https://www.researchgate.net/publication/285657757",
         "elibrary": "https://www.elibrary.ru/item.asp?id=27553991",
-        "cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6938877917946357547&as_sdt=5"
+        "cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6938877917946357547&as_sdt=5",
+        "scholar_ru": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x0O884MAAAAJ&citation_for_view=x0O884MAAAAJ:4OULZ7Gr8RgC"
       },
       "pdf": "papers/sppu-journal-2015.pdf",
       "biblio": {
@@ -1178,7 +1179,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2013,
-      "citations": 11,
+      "citations": 18,
       "i18n": {
         "ru": {
           "title": "Investigation of the optical properties of nanoporous membranes based on alumina",
@@ -1199,7 +1200,8 @@
         "researchgate": "https://www.researchgate.net/publication/263088205",
         "researchgate2": "https://www.researchgate.net/publication/262691829",
         "elibrary": "https://www.elibrary.ru/item.asp?id=22033468",
-        "cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1007278971766767204&as_sdt=5"
+        "cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15978922082205755910,1007278971766767204&as_sdt=5",
+        "scholar2": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x0O884MAAAAJ&citation_for_view=x0O884MAAAAJ:LkGwnXOMwfcC"
       },
       "aliases": [
         "conf-alumina-opt-a-2015",
@@ -2421,7 +2423,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2013,
-      "citations": 10,
+      "citations": 15,
       "i18n": {
         "ru": {
           "title": "Особенности синтеза люминесцирующих полупроводниковых наночастиц в полярных и неполярных средах",
@@ -2437,7 +2439,7 @@
         "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x0O884MAAAAJ&citation_for_view=x0O884MAAAAJ:SeFeTyx0c_EC",
         "researchgate": "https://www.researchgate.net/publication/280041436",
         "elibrary": "https://www.elibrary.ru/item.asp?id=20422743",
-        "cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2428114973353178605&as_sdt=5",
+        "cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2372443489845230038,2428114973353178605&as_sdt=5",
         "scholar_ru": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=x0O884MAAAAJ&citation_for_view=x0O884MAAAAJ:HoB7MX3m0LUC"
       },
       "aliases": [
