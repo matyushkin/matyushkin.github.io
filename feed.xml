@@ -5,8 +5,26 @@
   <link rel="alternate" type="text/html" href="https://matyushkin.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://matyushkin.github.io/feed.xml"/>
   <id>https://matyushkin.github.io/</id>
-  <updated>2026-10-14T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Leo Matyushkin</name><email>leva.matyushkin@gmail.com</email></author>
+  <entry>
+    <title xml:lang="en">Small Collisions</title>
+    <link rel="alternate" type="text/html" href="https://matyushkin.github.io/art/music/small-collisions/"/>
+    <id>https://matyushkin.github.io/art/music/small-collisions/</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Music" label="Музыка"/>
+    <summary type="text">1:25</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en">Leaving Sideways Quietly</title>
+    <link rel="alternate" type="text/html" href="https://matyushkin.github.io/art/music/leaving-sideways-quietly/"/>
+    <id>https://matyushkin.github.io/art/music/leaving-sideways-quietly/</id>
+    <published>2026-10-30T00:00:00Z</published>
+    <updated>2026-10-30T00:00:00Z</updated>
+    <category term="Music" label="Музыка"/>
+    <summary type="text">1:14</summary>
+  </entry>
   <entry>
     <title xml:lang="en">What the Clip Remembers — Music Channel Cover System</title>
     <link rel="alternate" type="text/html" href="https://matyushkin.github.io/art/behance/256475761/"/>
@@ -250,23 +268,5 @@
     <updated>2018-01-01T00:00:00Z</updated>
     <category term="Science" label="Наука"/>
     <summary type="text">VI НПК «Наука настоящего и будущего», СПбГЭТУ «ЛЭТИ», 24 марта 2018 г., с. 442–443. Е.М. Тихомиров, Л.Б. Матюшкин</summary>
-  </entry>
-  <entry>
-    <title xml:lang="ru">Исследование оптических свойств мембран поликристаллического анодного оксида алюминия в инфракрасной области спектра</title>
-    <link rel="alternate" type="text/html" href="https://matyushkin.github.io/science/index.html"/>
-    <id>https://matyushkin.github.io/science/index.html#conf-fizikaspb-alumina-ir-2018</id>
-    <published>2018-01-01T00:00:00Z</published>
-    <updated>2018-01-01T00:00:00Z</updated>
-    <category term="Science" label="Наука"/>
-    <summary type="text">Межд. конф. «Физика.СПб», 2018</summary>
-  </entry>
-  <entry>
-    <title xml:lang="ru">«а/я»</title>
-    <link rel="alternate" type="text/html" href="https://matyushkin.github.io/art/books/aya-2018/"/>
-    <id>https://matyushkin.github.io/art/books/aya-2018/</id>
-    <published>2018-01-01T00:00:00Z</published>
-    <updated>2018-01-01T00:00:00Z</updated>
-    <category term="Literature" label="Литература"/>
-    <summary type="text">самиздат</summary>
   </entry>
 </feed>
