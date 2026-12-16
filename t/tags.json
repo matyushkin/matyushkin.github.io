@@ -1,0 +1,26 @@
+{
+ "card": {
+  "kind": "card",
+  "url": "https://matyushkin.github.io/t/card/",
+  "page": {
+   "to": "https://matyushkin.github.io/"
+  }
+ },
+ "found": {
+  "kind": "found",
+  "url": "https://matyushkin.github.io/t/found/",
+  "page": {
+   "text": {
+    "en": "You have found something of mine. Thank you! Please write to me, and I will come to pick it up.",
+    "he": "מצאתם חפץ שלי. תודה רבה! כתבו לי, בבקשה, ואבוא לקחת אותו.",
+    "ru": "Вы нашли мою вещь. Спасибо! Напишите мне, пожалуйста, и я приеду за ней."
+   },
+   "contact": [
+    {
+     "href": "mailto:leva.matyushkin@gmail.com?subject=Found",
+     "label": "Email"
+    }
+   ]
+  }
+ }
+}
