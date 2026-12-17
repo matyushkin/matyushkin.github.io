@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /qr/
 Sitemap: https://matyushkin.github.io/sitemap.xml
+Sitemap: https://matyushkin.github.io/sitemap-main.xml
