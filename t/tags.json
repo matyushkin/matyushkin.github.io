@@ -22,5 +22,32 @@
     }
    ]
   }
+ },
+ "su5li7": {
+  "kind": "work",
+  "url": "https://matyushkin.github.io/t/su5li7/",
+  "page": {
+   "year": 2025,
+   "story": {
+    "en": "A parrot eats its lunch at the zoo, eyes closed, paying no attention to the visitors.\n\nIn March 2025 the painting was shown in Bat Yam, at an exhibition of artists who had moved to Israel. The mayor praised it.",
+    "he": "תוכי אוכל ארוחת צהריים בגן החיות בעיניים עצומות, ולא שם לב למבקרים.\n\nבמרץ 2025 הציור הוצג בבת ים, בתערוכה של אמנים עולים. ראש העיר שיבח אותו.",
+    "ru": "Попугай обедает в зоопарке, закрыв глаза, и не обращает внимания на посетителей.\n\nВ марте 2025 года картина была на выставке художников-репатриантов в Бат-Яме. Мэр города её похвалил."
+   },
+   "title": {
+    "en": "Parrot at a Meal in the Jerusalem Biblical Zoo",
+    "he": "תוכי בסעודה בגן החיות התנ\"כי בירושלים",
+    "ru": "Попугай за трапезой в Библейском зоопарке Иерусалима"
+   },
+   "medium": {
+    "en": "Oil on canvas, 20 × 30 cm",
+    "he": "שמן על בד, 20 × 30 ס\"מ",
+    "ru": "Холст, масло, 20 × 30 см"
+   }
+  },
+  "image": {
+   "src": "/t/su5li7.webp",
+   "width": 1087,
+   "height": 1600
+  }
  }
 }
