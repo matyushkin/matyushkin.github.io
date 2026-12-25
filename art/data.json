@@ -488,6 +488,22 @@
         "instagram": "https://www.instagram.com/reel/DgyPE0TNY1n/",
         "tiktok": "https://www.tiktok.com/@leo_matyushkin/video/7717806784576113941"
       }
+    },
+    {
+      "id": "tipping-the-hat",
+      "title": "Tipping the Hat",
+      "date": "2026-12-25",
+      "duration": "1:58",
+      "cover": "covers/tipping-the-hat.jpg",
+      "links": {
+        "bandlink": "https://band.link/34Kw6"
+      },
+      "videos": [
+        {
+          "youtube": "pwlhpvgFDq8",
+          "vertical": true
+        }
+      ]
     }
   ],
   "books": [
