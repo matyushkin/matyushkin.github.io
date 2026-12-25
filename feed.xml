@@ -5,8 +5,17 @@
   <link rel="alternate" type="text/html" href="https://matyushkin.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://matyushkin.github.io/feed.xml"/>
   <id>https://matyushkin.github.io/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Leo Matyushkin</name><email>leva.matyushkin@gmail.com</email></author>
+  <entry>
+    <title xml:lang="en">Tipping the Hat</title>
+    <link rel="alternate" type="text/html" href="https://matyushkin.github.io/art/music/tipping-the-hat/"/>
+    <id>https://matyushkin.github.io/art/music/tipping-the-hat/</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="Music" label="Музыка"/>
+    <summary type="text">1:58</summary>
+  </entry>
   <entry>
     <title xml:lang="en">Small Collisions</title>
     <link rel="alternate" type="text/html" href="https://matyushkin.github.io/art/music/small-collisions/"/>
@@ -259,14 +268,5 @@
     <updated>2018-01-01T00:00:00Z</updated>
     <category term="Science" label="Наука"/>
     <summary type="text">Автореферат диссертации, СПбГЭТУ «ЛЭТИ», 2018</summary>
-  </entry>
-  <entry>
-    <title xml:lang="ru">Разработка установки для диагностики наноструктурированных материалов методом объёмных индикатрис светорассеяния</title>
-    <link rel="alternate" type="text/html" href="https://www.researchgate.net/publication/324215748"/>
-    <id>https://matyushkin.github.io/science/index.html#scattering-indicatrix-thesis-2018</id>
-    <published>2018-01-01T00:00:00Z</published>
-    <updated>2018-01-01T00:00:00Z</updated>
-    <category term="Science" label="Наука"/>
-    <summary type="text">VI НПК «Наука настоящего и будущего», СПбГЭТУ «ЛЭТИ», 24 марта 2018 г., с. 442–443. Е.М. Тихомиров, Л.Б. Матюшкин</summary>
   </entry>
 </feed>
