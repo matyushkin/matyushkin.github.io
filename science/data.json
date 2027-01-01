@@ -312,7 +312,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2018,
-      "citations": 99,
+      "citations": 101,
       "i18n": {
         "ru": {
           "title": "Optical orientation and alignment of excitons in ensembles of inorganic perovskite nanocrystals",
@@ -653,7 +653,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2017,
-      "citations": 32,
+      "citations": 33,
       "i18n": {
         "ru": {
           "title": "Determination of the alumina membrane geometrical parameters using its optical spectra",
@@ -693,7 +693,7 @@
       "type": "publication",
       "subtype": "journal",
       "year": 2017,
-      "citations": 20,
+      "citations": 21,
       "i18n": {
         "ru": {
           "title": "Features of the formation of nanoporous membranes based on alumina from foil and new fields of applications",
@@ -2273,7 +2273,7 @@
       "id": "jpcs-alumina-optical-2014",
       "type": "conference",
       "year": 2014,
-      "citations": 21,
+      "citations": 22,
       "i18n": {
         "ru": {
           "title": "Optical transmission spectra of porous alumina membranes with different pore size",
