@@ -27,8 +27,8 @@
         "github": "https://github.com/matyushkin/djvu-rs",
         "docs": "https://docs.rs/djvu-rs"
       },
-      "downloads": 197327,
-      "downloads_updated": "2027-01-01",
+      "downloads": 203718,
+      "downloads_updated": "2027-01-02",
       "i18n": {
         "ru": {
           "description": "Чтение, отрисовка и создание файлов DjVu на чистом Rust. Конвертирует в PDF, EPUB, TIFF, PNG и текст. Есть командная строка, сборка под WebAssembly и привязки для Python."
@@ -77,11 +77,11 @@
         }
       },
       "version": "1.0.0",
-      "pypi_through": "2026-12-31",
+      "pypi_through": "2027-01-01",
       "downloads_by": {
-        "crates": 80028,
-        "npm": 35567,
-        "pypi": 81732
+        "crates": 82076,
+        "npm": 39273,
+        "pypi": 82369
       }
     },
     {
